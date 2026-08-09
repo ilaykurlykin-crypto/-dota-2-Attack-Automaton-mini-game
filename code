@@ -1,0 +1,51 @@
+import keyboard
+import os
+import time
+#this code for dota 2 Automaton Attack mini-game
+
+print("Key for run - Del. Key for stop - F10")
+def stop():
+    os._exit(0)
+keyboard.add_hotkey("f10",stop)
+keyboard.wait('Del')
+while True :
+    keyboard.press_and_release('a')
+    keyboard.press_and_release('s')
+
+    keyboard.press_and_release('b')
+
+    keyboard.press_and_release('d')
+
+    keyboard.press_and_release('f')
+
+    keyboard.press_and_release('g')
+
+    keyboard.press_and_release('h')
+
+    keyboard.press_and_release('j')
+
+    keyboard.press_and_release('k')
+
+    keyboard.press_and_release('l')
+
+    keyboard.press_and_release('z')
+    keyboard.press_and_release('x')
+    keyboard.press_and_release('c')
+    keyboard.press_and_release('v')
+    keyboard.press_and_release('q')
+    keyboard.press_and_release('n')
+    keyboard.press_and_release('m')
+    keyboard.press_and_release('w')
+    keyboard.press_and_release('e')
+    keyboard.press_and_release('r')
+    keyboard.press_and_release('t')
+    keyboard.press_and_release('y')
+    keyboard.press_and_release('u')
+    keyboard.press_and_release('i')
+    keyboard.press_and_release('o')
+    keyboard.press_and_release('p')
+    time.sleep(0.1)
+
+
+
+
